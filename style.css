@@ -1,0 +1,260 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    
+}
+
+/* Empieza barra de navegación*/
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:#424242;
+    padding: 40px;
+}
+.logo a {
+    color: white;
+    font-size: 30px;
+    text-decoration: none; 
+    font-weight: bold; 
+}
+.nav-side {
+    display: flex;
+    align-items: center;
+    gap: 10px; 
+
+}
+.nav-links {
+    list-style: none; 
+    display: flex;
+    gap: 10px;
+    margin: 0px;
+    padding: 0;
+    font-weight: bold;
+}
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 6px 10px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.navbar .nav-links a:hover {
+    background-color: #00bcd4;
+}
+
+.logout {
+    background-color: #00bcd4;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 16px;
+    cursor: pointer;
+}
+
+.logout:hover {
+    background-color: rgb(8, 69, 235);
+}
+/* Termina barra de navegación*/
+
+/* Empieza tarjeta de usuario*/
+.card {
+    background-color: white;
+    margin: 50px;
+    padding: 0;
+    width: 750px;
+    height: 500px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    box-sizing: border-box; 
+}
+
+.header {
+    background-color: #00bcd4;
+    height: 130px;
+}
+
+.profile-pic {
+    margin-top: -60px;
+}
+
+.profile-pic img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid white;
+    margin-left: 40px;
+}
+
+.info {
+    margin-left: 40px;
+}
+
+.info h2 {
+    margin: 10px 0 5px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.location {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.edit {
+    color: blue;
+    border-radius: 0;
+    background-color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Termina tarjeta de usuario*/
+
+/*Tarjeta de educacíon*/
+.edu-card {
+    background-color: white;
+    margin: 50px;
+    padding: 30px;     
+    width: 750px;
+    height: 200px;       
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    box-sizing: border-box; 
+}
+
+.info-2 {
+    margin-left: 5px;
+}
+
+.info-2 h2 {
+    margin: 10px 0 5px;
+    font-size: 30px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.edu-info{
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 10px;    
+}
+
+/* Inicio Tarjeta de solicitudes*/
+.app-card {
+    background-color: white;
+    margin: 40px;
+    margin-top: -800px;
+    margin-left: 900px;
+    padding: 10px 40px 40px 40px;
+    width: 500px;
+    height: 300px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+
+}
+.app-card h2{
+    margin: 10px 0 5px;
+    font-size: 30px;
+    font-weight: bold;
+    line-height: 2;
+    text-align: center;
+}
+.app{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.app img {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    border: 3px solid  #00bcd4;
+    margin-left: 30px;
+}
+
+.app p{
+    font-size: 16px;
+    margin-right: 30px;
+}
+
+.actions{
+    display: flex;              
+    gap: 40px;
+    margin-right: 60px;
+}
+.accept, .decline {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    color: palevioletred;
+    background-color: white;
+    border: 3px solid palevioletred;
+}
+.accept:hover, .decline:hover {
+    background-color: palevioletred;
+    color: white;
+    transition: 0.3s;
+    cursor: pointer;
+}
+/* Inicio Tarjeta conexiones*/
+.conex-card {
+    background-color: white;
+    margin: 40px;
+    margin-left: 900px;
+    padding: 10px 40px 40px 40px;
+    width: 500px;
+    height: 650px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+
+}
+.conex-card h2{
+    margin: 10px 0 5px;
+    font-size: 30px;
+    font-weight: bold;
+    line-height: 2;
+}
+.app-2{
+    display: flex;
+    align-items: center;
+    margin-left: 0px;
+    margin-bottom: 20px;
+}
+
+.app-2 img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    border: 2px solid black;
+    margin-left: 10px;
+}
+
+
+.app-2 p{
+    font-size: 16px;
+    margin-left: 20px;
+}
